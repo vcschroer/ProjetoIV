@@ -11,7 +11,8 @@ public class MenuWaveEffect : MonoBehaviour
     [Header("Conchas e Pedrinhas na Beira do Mar")]
     [SerializeField] private RectTransform[] shellTransforms;
     [SerializeField] private float shellPushDistance = 15f;
-    [SerializeField] private float shellSmoothSpeed = 6f;   
+    [SerializeField] private float shellSmoothSpeed = 6f;
+
     [Header("Movimento Horizontal (Vinda da Direita)")]
     [SerializeField] private float startX = 600f;
     [SerializeField] private float maxTravelDistance = 350f;
@@ -33,8 +34,8 @@ public class MenuWaveEffect : MonoBehaviour
         public float randomSeed;
     }
 
-    private List<WaveData> activeWaves = new List<WaveData>();
-    private Dictionary<RectTransform, Vector2> shellsOriginalPositions = new Dictionary<RectTransform, Vector2>();
+    private readonly List<WaveData> activeWaves = new List<WaveData>();
+    private readonly Dictionary<RectTransform, Vector2> shellsOriginalPositions = new Dictionary<RectTransform, Vector2>();
     private float spawnTimer = 0f;
 
     private void Start()
@@ -112,7 +113,6 @@ public class MenuWaveEffect : MonoBehaviour
         {
             if (shell != null && shellsOriginalPositions.TryGetValue(shell, out Vector2 origPos))
             {
-
                 float targetOffsetX = -waveExtension * shellPushDistance;
                 Vector2 targetPos = origPos + new Vector2(targetOffsetX, 0f);
 

@@ -14,10 +14,12 @@ public class SeaTideController : MonoBehaviour
     [SerializeField] private int clicksToChangeTide = 3;
     private int remainingClicks;
 
-    [Header("UI do Contador de Movimentos")]
+    [Header("UI do Contador de Movimentos e Ícone")]
+    [SerializeField] private GameObject tideUIContainer;
     [SerializeField] private TMP_Text tideClicksText;
     [SerializeField] private string risingPrefix = "";
     [SerializeField] private string loweringPrefix = "";
+    [SerializeField] private float uiFadeInDuration = 0.4f;
 
     [Header("Movimento da Água")]
     [SerializeField] private float riseAmount = 1f;
@@ -37,6 +39,7 @@ public class SeaTideController : MonoBehaviour
     [SerializeField] private float supportMaxPenetration = 0.4f;
 
     private Ship sceneShip;
+    private CanvasGroup tideUICanvasGroup;
 
     private bool isTransitioning;
     private bool isHighTide;
@@ -60,6 +63,7 @@ public class SeaTideController : MonoBehaviour
         remainingClicks = clicksToChangeTide;
         initialWaterY = transform.position.y;
 
+        SetupTideUICanvasGroup();
         UpdateTideUI();
     }
 
@@ -70,7 +74,69 @@ public class SeaTideController : MonoBehaviour
         if (player == null)
             player = FindFirstObjectByType<PlayerController>();
 
+        if (sceneShip != null)
+        {
+            HideTideUIImmediate();
+        }
+
         UpdateTideUI();
+    }
+
+    private void SetupTideUICanvasGroup()
+    {
+        if (tideUIContainer == null && tideClicksText != null)
+        {
+            tideUIContainer = tideClicksText.gameObject;
+        }
+
+        if (tideUIContainer != null)
+        {
+            tideUICanvasGroup = tideUIContainer.GetComponent<CanvasGroup>();
+            if (tideUICanvasGroup == null)
+            {
+                tideUICanvasGroup = tideUIContainer.AddComponent<CanvasGroup>();
+            }
+        }
+    }
+
+    public void HideTideUIImmediate()
+    {
+        SetupTideUICanvasGroup();
+
+        if (tideUICanvasGroup != null)
+        {
+            tideUICanvasGroup.alpha = 0f;
+            tideUICanvasGroup.interactable = false;
+            tideUICanvasGroup.blocksRaycasts = false;
+        }
+    }
+
+    public Coroutine FadeInTideUI()
+    {
+        return StartCoroutine(FadeInTideUIRoutine());
+    }
+
+    private IEnumerator FadeInTideUIRoutine()
+    {
+        SetupTideUICanvasGroup();
+
+        if (tideUICanvasGroup == null || !isTideActive)
+            yield break;
+
+        float startAlpha = tideUICanvasGroup.alpha;
+        float elapsed = 0f;
+
+        while (elapsed < uiFadeInDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / uiFadeInDuration));
+            tideUICanvasGroup.alpha = Mathf.Lerp(startAlpha, 1f, t);
+            yield return null;
+        }
+
+        tideUICanvasGroup.alpha = 1f;
+        tideUICanvasGroup.interactable = true;
+        tideUICanvasGroup.blocksRaycasts = true;
     }
 
     public void RegisterPlayerMoveClick()

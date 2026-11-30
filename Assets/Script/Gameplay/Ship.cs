@@ -123,6 +123,16 @@ public class Ship : MonoBehaviour
 
     private IEnumerator PirateLandingSequence()
     {
+        if (SeaTideController.Instance != null && SeaTideController.Instance.gameObject.activeInHierarchy)
+        {
+            SeaTideController.Instance.HideTideUIImmediate();
+        }
+
+        if (TutorialObjectiveUI.Instance != null && TutorialObjectiveUI.Instance.gameObject.activeInHierarchy)
+        {
+            TutorialObjectiveUI.Instance.HideImmediate();
+        }
+
         PlayerController playerController = playerInstance != null ? playerInstance.GetComponent<PlayerController>() : null;
         if (playerController != null)
         {
@@ -145,6 +155,14 @@ public class Ship : MonoBehaviour
         if (landingTile == null)
         {
             Debug.LogError("O Landing Tile não foi atribuído no Inspector do Ship!");
+            if (SeaTideController.Instance != null && SeaTideController.Instance.gameObject.activeInHierarchy)
+            {
+                yield return SeaTideController.Instance.FadeInTideUI();
+            }
+            if (TutorialObjectiveUI.Instance != null && TutorialObjectiveUI.Instance.gameObject.activeInHierarchy)
+            {
+                TutorialObjectiveUI.Instance.ShowTutorialObjective();
+            }
             if (playerController != null) playerController.SetInputLock(false);
             if (orbitCamera != null) orbitCamera.SetZoomLock(false, normalZoomDistance);
             yield break;
@@ -221,6 +239,16 @@ public class Ship : MonoBehaviour
             }
 
             yield return TreasureMapUI.Instance.ShowIntroSequence(autoMinimizeDelay);
+        }
+
+        if (SeaTideController.Instance != null && SeaTideController.Instance.gameObject.activeInHierarchy)
+        {
+            yield return SeaTideController.Instance.FadeInTideUI();
+        }
+
+        if (TutorialObjectiveUI.Instance != null && TutorialObjectiveUI.Instance.gameObject.activeInHierarchy)
+        {
+            TutorialObjectiveUI.Instance.ShowTutorialObjective();
         }
 
         if (orbitCamera != null)
