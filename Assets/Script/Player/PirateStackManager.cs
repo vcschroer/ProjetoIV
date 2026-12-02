@@ -96,22 +96,55 @@ public class PirateStackManager : MonoBehaviour
         return null;
     }
 
+    private GameObject FindDroppedPirateAtColumn(Vector3Int columnGridPos)
+    {
+        GameObject[] droppedPirates = GameObject.FindGameObjectsWithTag("DroppedPirate");
+        GameObject topPirate = null;
+        int highestY = int.MinValue;
+
+        foreach (var p in droppedPirates)
+        {
+            if (p == null || stackedPirates.Contains(p)) continue;
+            Vector3Int pPos = Vector3Int.RoundToInt(p.transform.position);
+            if (pPos.x == columnGridPos.x && pPos.z == columnGridPos.z && Mathf.Abs(pPos.y - columnGridPos.y) <= 2)
+            {
+                if (pPos.y > highestY)
+                {
+                    highestY = pPos.y;
+                    topPirate = p;
+                }
+            }
+        }
+
+        return topPirate;
+    }
+
+    private bool HasDroppedObjectAtColumn(Vector3Int columnGridPos)
+    {
+        if (FindDroppedPirateAtColumn(columnGridPos) != null)
+            return true;
+
+        GameObject[] droppedCrates = GameObject.FindGameObjectsWithTag("DroppedCrate");
+        foreach (var c in droppedCrates)
+        {
+            if (c == null) continue;
+            Vector3Int cPos = Vector3Int.RoundToInt(c.transform.position);
+            if (cPos.x == columnGridPos.x && cPos.z == columnGridPos.z && Mathf.Abs(cPos.y - columnGridPos.y) <= 2)
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     private Vector3Int CalculateDropGridPos(BlockTile targetTile, out bool isWaterDrop)
     {
         Vector3Int tileGridPos = Vector3Int.RoundToInt(targetTile.transform.position);
 
         if (targetTile.isWaterTile)
         {
-            Collider[] collidersInWater = Physics.OverlapSphere(new Vector3(tileGridPos.x, tileGridPos.y + 0.5f, tileGridPos.z), 0.35f);
-            bool objectInWater = false;
-            foreach (var col in collidersInWater)
-            {
-                if (GetAnyDroppedRoot(col.gameObject) != null)
-                {
-                    objectInWater = true;
-                    break;
-                }
-            }
+            bool objectInWater = HasDroppedObjectAtColumn(tileGridPos);
 
             if (!objectInWater)
             {
@@ -201,11 +234,19 @@ public class PirateStackManager : MonoBehaviour
             GameObject hitObject = hit.collider.gameObject;
 
             GameObject droppedPirate = GetDroppedPirateRoot(hitObject);
-            if (droppedPirate != null && CanPickupPirate(droppedPirate))
+            if (droppedPirate != null)
             {
                 BlockTile pirateTile = droppedPirate.GetComponentInParent<BlockTile>();
                 UpdateTileHighlight(pirateTile);
-                CursorManager.Instance.SetCursorType(CursorState.PickupPirate);
+
+                if (CanPickupPirate(droppedPirate))
+                {
+                    CursorManager.Instance.SetCursorType(CursorState.PickupPirate);
+                }
+                else
+                {
+                    CursorManager.Instance.SetCursorType(CursorState.InvalidPlacement);
+                }
                 return;
             }
 
@@ -226,6 +267,15 @@ public class PirateStackManager : MonoBehaviour
 
             if (clickedTile != null)
             {
+                Vector3Int groundGridPos = Vector3Int.RoundToInt(clickedTile.transform.position);
+
+                GameObject pirateAtTileColumn = FindDroppedPirateAtColumn(groundGridPos);
+                if (pirateAtTileColumn != null && CanPickupPirate(pirateAtTileColumn))
+                {
+                    CursorManager.Instance.SetCursorType(CursorState.PickupPirate);
+                    return;
+                }
+
                 Collider[] colliders = Physics.OverlapSphere(clickedTile.transform.position + Vector3.up * 0.5f, 0.5f);
                 foreach (Collider col in colliders)
                 {
@@ -247,6 +297,7 @@ public class PirateStackManager : MonoBehaviour
                     }
                 }
 
+                // 4. Só depois verifica regras de Drop
                 int totalCarriedCount = GetStackCount() + (crateStackManager != null ? crateStackManager.GetCrateCount() : 0);
 
                 if (clickedTile.maxAllowedHeight > 0 && (1 + totalCarriedCount) > clickedTile.maxAllowedHeight)
@@ -256,7 +307,6 @@ public class PirateStackManager : MonoBehaviour
                 }
 
                 Vector3Int playerPos = Vector3Int.RoundToInt(transform.position);
-                Vector3Int groundGridPos = Vector3Int.RoundToInt(clickedTile.transform.position);
 
                 int distanceX = Mathf.Abs(playerPos.x - groundGridPos.x);
                 int distanceZ = Mathf.Abs(playerPos.z - groundGridPos.z);
@@ -268,7 +318,14 @@ public class PirateStackManager : MonoBehaviour
                 {
                     if (clickedTile.isWaterTile)
                     {
-                        CursorManager.Instance.SetCursorType(CursorState.ValidPlacement);
+                        if (HasDroppedObjectAtColumn(groundGridPos))
+                        {
+                            CursorManager.Instance.SetCursorType(CursorState.InvalidPlacement);
+                        }
+                        else
+                        {
+                            CursorManager.Instance.SetCursorType(CursorState.ValidPlacement);
+                        }
                         return;
                     }
 
@@ -393,24 +450,41 @@ public class PirateStackManager : MonoBehaviour
                 return;
 
             GameObject rootPirate = GetDroppedPirateRoot(hitObject);
-
-            if (rootPirate != null && !IsPlayerStandingOn(rootPirate))
+            if (rootPirate != null)
             {
-                bool pickedUp = TryPickupPirate(rootPirate);
-                if (pickedUp) return;
+                if (!IsPlayerStandingOn(rootPirate))
+                {
+                    TryPickupPirate(rootPirate);
+                }
+                return;
             }
 
             BlockTile clickedTile = hitObject.GetComponentInParent<BlockTile>();
             if (clickedTile != null)
             {
+                Vector3Int tileGridPos = Vector3Int.RoundToInt(clickedTile.transform.position);
+
+                GameObject pirateAtColumn = FindDroppedPirateAtColumn(tileGridPos);
+                if (pirateAtColumn != null)
+                {
+                    if (!IsPlayerStandingOn(pirateAtColumn))
+                    {
+                        TryPickupPirate(pirateAtColumn);
+                    }
+                    return;
+                }
+
                 Collider[] collidersOnTile = Physics.OverlapSphere(clickedTile.transform.position + Vector3.up * 0.5f, 0.5f);
                 foreach (Collider col in collidersOnTile)
                 {
                     GameObject pirateOnTile = GetDroppedPirateRoot(col.gameObject);
-                    if (pirateOnTile != null && !IsPlayerStandingOn(pirateOnTile))
+                    if (pirateOnTile != null)
                     {
-                        bool pickedUp = TryPickupPirate(pirateOnTile);
-                        if (pickedUp) return;
+                        if (!IsPlayerStandingOn(pirateOnTile))
+                        {
+                            TryPickupPirate(pirateOnTile);
+                        }
+                        return;
                     }
                 }
 
@@ -441,7 +515,6 @@ public class PirateStackManager : MonoBehaviour
 
         isBusy = true;
 
-        // Som de passo ao pegar o pirata de volta
         FMODUnity.RuntimeManager.PlayOneShot("event:/SFX/STEP", pirate.transform.position);
 
         Vector3Int currentPirateGridPos = Vector3Int.RoundToInt(pirate.transform.position);
@@ -541,10 +614,14 @@ public class PirateStackManager : MonoBehaviour
 
     private void TryDropPirate(BlockTile targetTile)
     {
-        if (stackedPirates.Count == 0) return;
+        if (stackedPirates.Count == 0 || targetTile == null) return;
+
+        if (GetAnyDroppedRoot(targetTile.gameObject) != null) return;
 
         Vector3Int playerPos = Vector3Int.RoundToInt(transform.position);
         Vector3Int groundGridPos = Vector3Int.RoundToInt(targetTile.transform.position);
+
+        if (targetTile.isWaterTile && HasDroppedObjectAtColumn(groundGridPos)) return;
 
         int distanceX = Mathf.Abs(playerPos.x - groundGridPos.x);
         int distanceZ = Mathf.Abs(playerPos.z - groundGridPos.z);
@@ -567,6 +644,8 @@ public class PirateStackManager : MonoBehaviour
     {
         isBusy = true;
 
+        SetTagRecursively(pirate, "DroppedPirate");
+
         Vector3 startPos = pirate.transform.position;
         Vector3 targetPos = new Vector3(finalGridPos.x, finalGridPos.y, finalGridPos.z);
 
@@ -588,7 +667,6 @@ public class PirateStackManager : MonoBehaviour
         pirate.transform.rotation = Quaternion.identity;
 
         PirateJuice juice = pirate.GetComponentInChildren<PirateJuice>();
-        SetTagRecursively(pirate, "DroppedPirate");
 
         int tileLayerIndex = LayerMask.NameToLayer(tileLayerName);
         if (tileLayerIndex != -1)

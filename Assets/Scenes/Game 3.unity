@@ -2174,6 +2174,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.24936
@@ -4542,6 +4546,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (50)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.24936
@@ -4980,6 +4988,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7213,6 +7225,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (29)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 20.24936
@@ -8390,6 +8406,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9722,6 +9742,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (28)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26006,6 +26030,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (30)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 21.24936
@@ -26067,6 +26095,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26192,6 +26224,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (57)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.24936
@@ -26253,6 +26289,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -28165,6 +28205,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 15.24936
@@ -29544,6 +29588,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -31164,6 +31212,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (42)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 15.24936
@@ -31225,6 +31277,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (44)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -32163,6 +32219,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (54)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34291,10 +34351,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2996006573897066983, guid: 0e5cfac97e6030f448255252fbb0b243, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 656196189}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e5cfac97e6030f448255252fbb0b243, type: 3}
 --- !u!1001 &514486566
 PrefabInstance:
@@ -34617,6 +34674,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -38164,6 +38225,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 15.24936
@@ -40400,6 +40465,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -44154,37 +44223,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 319532543297062236, guid: 52f5bf096edd6e749a462c33b1f22d5e, type: 3}
   m_PrefabInstance: {fileID: 654748157}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &656196188 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2996006573897066983, guid: 0e5cfac97e6030f448255252fbb0b243, type: 3}
-  m_PrefabInstance: {fileID: 514006945}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &656196189
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 656196188}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 17b530b088052924891c24fa9e179dcb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SeaTideController
-  isTideActive: 1
-  clicksToChangeTide: 5
-  tideClicksText: {fileID: 675226354}
-  risingPrefix: 
-  loweringPrefix: 
-  riseAmount: 3
-  transitionDuration: 1
-  floatSurfaceOffset: 0
-  player: {fileID: 0}
-  playerBodyCollider: {fileID: 0}
-  drownHeightThreshold: 0.4
-  supportProbeDistance: 0.35
-  supportRayStartOffset: 0.05
-  supportMaxPenetration: 0.15
 --- !u!1001 &656710523
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -44760,6 +44798,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.24936
@@ -45182,143 +45224,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 277692807426249016, guid: adb34577dc64d3d4e9799aaa2eb617c0, type: 3}
   m_PrefabInstance: {fileID: 673605531}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &675226353
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 675226356}
-  - component: {fileID: 675226355}
-  - component: {fileID: 675226354}
-  m_Layer: 5
-  m_Name: mare text
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &675226354
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 675226353}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: asadsad
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 9e1d0927f3aa8184f9d9ba5a4e4ff433, type: 2}
-  m_sharedMaterial: {fileID: 5620683149072558547, guid: 9e1d0927f3aa8184f9d9ba5a4e4ff433, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 22.85
-  m_fontSizeBase: 22.85
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: -45.065998, z: -25.18393, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &675226355
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 675226353}
-  m_CullTransparentMesh: 1
---- !u!224 &675226356
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 675226353}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1102466950}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 270.90002, y: 139}
-  m_SizeDelta: {x: 200, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &676210954
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -47197,6 +47102,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (53)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -52719,6 +52628,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.24936
@@ -54269,6 +54182,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (38)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 20.24936
@@ -55206,6 +55123,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (48)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 17.24936
@@ -55679,6 +55600,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (40)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -57040,6 +56965,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -60103,6 +60032,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (36)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -66169,6 +66102,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (41)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 15.24936
@@ -67346,6 +67283,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -69052,6 +68993,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (25)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.24936
@@ -69926,6 +69871,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (32)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -72596,7 +72545,6 @@ RectTransform:
   m_Children:
   - {fileID: 279954229}
   - {fileID: 1434492057}
-  - {fileID: 675226356}
   m_Father: {fileID: 1252102374}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -73855,6 +73803,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (52)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -77726,6 +77678,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.24936
@@ -80689,6 +80645,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (51)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.24936
@@ -80750,6 +80710,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (56)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -81246,6 +81210,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -82064,6 +82032,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (31)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -83492,6 +83464,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (43)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -85693,6 +85669,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -89802,6 +89782,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (35)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 20.24936
@@ -92452,6 +92436,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (55)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -100119,6 +100107,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (34)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 19.24936
@@ -101671,6 +101663,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (27)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.24936
@@ -103096,6 +103092,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -104632,6 +104632,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (33)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -107237,6 +107241,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (59)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.24936
@@ -107620,6 +107628,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -110914,6 +110926,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (47)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.24936
@@ -112230,6 +112246,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (49)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -114363,6 +114383,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (45)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.24936
@@ -114735,6 +114759,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.24936
@@ -114796,6 +114824,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -117973,6 +118005,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -122131,6 +122167,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (46)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 16.24936
@@ -123208,6 +123248,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (58)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.24936
@@ -124155,6 +124199,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -126346,6 +126394,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tile_agua (37)
       objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 21.24936
@@ -126965,6 +127017,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -127678,6 +127734,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -128427,6 +128487,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -137163,6 +137227,10 @@ PrefabInstance:
     - target: {fileID: 1951016219182269157, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_Name
       value: Tile_agua (39)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4090428763039169154, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
+      propertyPath: isWaterTile
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8479029869741757959, guid: a6df7407e3975044ca48fa97cefb0dd9, type: 3}
       propertyPath: m_LocalPosition.x
