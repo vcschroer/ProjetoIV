@@ -21,6 +21,11 @@ public class SeaTideController : MonoBehaviour
     [SerializeField] private string loweringPrefix = "";
     [SerializeField] private float uiFadeInDuration = 0.4f;
 
+    [Header("Animação do Contador (Pop & Reset)")]
+    [SerializeField] private float popScale = 1.35f;
+    [SerializeField] private float popDuration = 0.22f;
+    [SerializeField] private float resetStepDelay = 0.08f;
+
     [Header("Movimento da Água")]
     [SerializeField] private float riseAmount = 1f;
     [SerializeField] private float transitionDuration = 1f;
@@ -40,6 +45,11 @@ public class SeaTideController : MonoBehaviour
 
     private Ship sceneShip;
     private CanvasGroup tideUICanvasGroup;
+
+    private Vector3 initialTextScale = Vector3.one;
+    private Coroutine popCoroutine;
+    private Coroutine resetCountCoroutine;
+    private int lastDisplayedClicks = -1;
 
     private bool isTransitioning;
     private bool isHighTide;
@@ -63,8 +73,13 @@ public class SeaTideController : MonoBehaviour
         remainingClicks = clicksToChangeTide;
         initialWaterY = transform.position.y;
 
+        if (tideClicksText != null)
+        {
+            initialTextScale = tideClicksText.rectTransform.localScale;
+        }
+
         SetupTideUICanvasGroup();
-        UpdateTideUI();
+        SetTideTextImmediate(remainingClicks);
     }
 
     private void Start()
@@ -79,7 +94,7 @@ public class SeaTideController : MonoBehaviour
             HideTideUIImmediate();
         }
 
-        UpdateTideUI();
+        SetTideTextImmediate(remainingClicks);
     }
 
     private void SetupTideUICanvasGroup()
@@ -146,7 +161,7 @@ public class SeaTideController : MonoBehaviour
 
         remainingClicks = Mathf.Max(0, remainingClicks - 1);
 
-        UpdateTideUI();
+        UpdateTideUI(animatePop: true);
 
         if (remainingClicks <= 0)
         {
@@ -157,14 +172,102 @@ public class SeaTideController : MonoBehaviour
         }
     }
 
-    private void UpdateTideUI()
+    private void SetTideTextImmediate(int value)
     {
         if (tideClicksText == null)
             return;
 
+        lastDisplayedClicks = value;
         string prefix = isHighTide ? loweringPrefix : risingPrefix;
+        tideClicksText.text = $"{prefix}{value}";
+    }
 
-        tideClicksText.text = $"{prefix}{remainingClicks}";
+    private void UpdateTideUI(bool animatePop = true, bool isResettingToMax = false)
+    {
+        if (tideClicksText == null)
+            return;
+
+        if (isResettingToMax)
+        {
+            if (resetCountCoroutine != null)
+                StopCoroutine(resetCountCoroutine);
+
+            resetCountCoroutine = StartCoroutine(ResetCountAnimationRoutine(clicksToChangeTide));
+            return;
+        }
+
+        bool valueChanged = lastDisplayedClicks != remainingClicks;
+        SetTideTextImmediate(remainingClicks);
+
+        if (animatePop && valueChanged)
+        {
+            TriggerTextPop();
+        }
+    }
+
+    private IEnumerator ResetCountAnimationRoutine(int targetValue)
+    {
+        int startValue = Mathf.Max(0, lastDisplayedClicks);
+
+        if (startValue >= targetValue)
+        {
+            SetTideTextImmediate(targetValue);
+            TriggerTextPop();
+            resetCountCoroutine = null;
+            yield break;
+        }
+
+        for (int i = startValue + 1; i <= targetValue; i++)
+        {
+            SetTideTextImmediate(i);
+            TriggerTextPop();
+
+            if (i < targetValue)
+            {
+                yield return new WaitForSeconds(resetStepDelay);
+            }
+        }
+
+        resetCountCoroutine = null;
+    }
+
+    private void TriggerTextPop()
+    {
+        if (tideClicksText == null || !gameObject.activeInHierarchy)
+            return;
+
+        if (popCoroutine != null)
+            StopCoroutine(popCoroutine);
+
+        popCoroutine = StartCoroutine(PopTextRoutine());
+    }
+
+    private IEnumerator PopTextRoutine()
+    {
+        RectTransform targetRect = tideClicksText.rectTransform;
+        Vector3 peakScale = initialTextScale * popScale;
+        float halfDuration = popDuration * 0.5f;
+
+        float elapsed = 0f;
+        while (elapsed < halfDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / halfDuration);
+            targetRect.localScale = Vector3.Lerp(initialTextScale, peakScale, t);
+            yield return null;
+        }
+
+        elapsed = 0f;
+        while (elapsed < halfDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / halfDuration));
+            targetRect.localScale = Vector3.Lerp(peakScale, initialTextScale, t);
+            yield return null;
+        }
+
+        targetRect.localScale = initialTextScale;
+        popCoroutine = null;
     }
 
     private IEnumerator RiseTideRoutine()
@@ -445,9 +548,9 @@ public class SeaTideController : MonoBehaviour
         isHighTide = false;
         remainingClicks = clicksToChangeTide;
 
-        UpdateTideUI();
+        UpdateTideUI(animatePop: true, isResettingToMax: true);
 
-        CheckPlayerSafety(false);
+        CheckPlayerSafety(false, skipUIUpdate: true);
     }
 
     private void MovePlayerWithPlatform(
@@ -802,7 +905,7 @@ public class SeaTideController : MonoBehaviour
         return transform.position.y;
     }
 
-    private void CheckPlayerSafety(bool rodeDroppedSupport = false)
+    private void CheckPlayerSafety(bool rodeDroppedSupport = false, bool skipUIUpdate = false)
     {
         if (player == null)
             player = FindFirstObjectByType<PlayerController>();
@@ -818,7 +921,7 @@ public class SeaTideController : MonoBehaviour
             remainingClicks = clicksToChangeTide;
             isTransitioning = false;
             player.SetInputLock(false);
-            UpdateTideUI();
+            if (!skipUIUpdate) UpdateTideUI(animatePop: true, isResettingToMax: true);
             return;
         }
 
@@ -839,7 +942,7 @@ public class SeaTideController : MonoBehaviour
             remainingClicks = clicksToChangeTide;
             isTransitioning = false;
             player.SetInputLock(false);
-            UpdateTideUI();
+            if (!skipUIUpdate) UpdateTideUI(animatePop: true, isResettingToMax: true);
             return;
         }
 
@@ -866,7 +969,7 @@ public class SeaTideController : MonoBehaviour
 
         player.SetInputLock(false);
 
-        UpdateTideUI();
+        if (!skipUIUpdate) UpdateTideUI(animatePop: true, isResettingToMax: true);
     }
 
     public int GetRemainingClicks()

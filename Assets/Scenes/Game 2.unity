@@ -35666,8 +35666,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -527.8, y: -103.400024}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: -309.8874, y: 67.56044}
+  m_SizeDelta: {x: 100, y: 45.731}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &297148371
 PrefabInstance:
@@ -61252,7 +61252,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: -45.065998, z: -25.18393, w: 0}
+  m_margin: {x: 0, y: 0.5463352, z: -0.546587, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -61282,8 +61282,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 226.1, y: 151.2}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 18.2042, y: 6.7672043}
+  m_SizeDelta: {x: 49.3176, y: 29.6178}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &504588676
 GameObject:
@@ -64222,6 +64222,10 @@ PrefabInstance:
     - target: {fileID: 4443414174427517282, guid: 726d70d3e2c9c5b49a2e088665b1cd27, type: 3}
       propertyPath: m_Name
       value: Canvas_Transicao
+      objectReference: {fileID: 0}
+    - target: {fileID: 4443414174427517282, guid: 726d70d3e2c9c5b49a2e088665b1cd27, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7274315114811110592, guid: 726d70d3e2c9c5b49a2e088665b1cd27, type: 3}
       propertyPath: m_Pivot.x
@@ -78572,7 +78576,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 207.5, y: 177.3}
+  m_AnchoredPosition: {x: -14.628586, y: 8.336609}
   m_SizeDelta: {x: 37.939, y: 26.479}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &639825716
@@ -80877,6 +80881,9 @@ MonoBehaviour:
   risingPrefix: 
   loweringPrefix: 
   uiFadeInDuration: 0.4
+  popScale: 1.35
+  popDuration: 0.22
+  resetStepDelay: 0.08
   riseAmount: 3
   transitionDuration: 1
   floatSurfaceOffset: 0
